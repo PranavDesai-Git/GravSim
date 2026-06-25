@@ -1,0 +1,16 @@
+build/
+bin/
+lib/
+*.o
+*.a
+*.so
+*.out
+
+compile_commands.json
+
+*~
+*.swp
+*.swo
+.DS_Store
+
+.directory
